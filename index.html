@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>يحيي إبراهيم يحيي | محترف تعديل فيديو</title>
+    <meta name="description" content="محترف تعديل فيديو وصانع محتوى - دروس ومحتوى حصري حول المونتاج وتحرير الفيديو">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Loading Animation -->
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Background Effects -->
+    <div class="bg-effects">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-text">يحيي<span class="highlight">.</span>إبراهيم</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">الرئيسية</a></li>
+                <li><a href="#videos">Portfolio</a></li>
+                <li><a href="#contact">الاستفسارات</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-image reveal">
+                <div class="image-wrapper">
+                    <img src="IMG.jpg"
+                        alt="يحيي إبراهيم يحيي - محترف تعديل فيديو">
+                    <div class="image-border"></div>
+                </div>
+            </div>
+            <div class="hero-content reveal delay-1">
+                <h2 class="greeting">مرحباً بك، أنا</h2>
+                <h1 class="title">Yehia <span>Ibrahim</span> Yehia</h1>
+                <h3 class="subtitle">محترف تعديل فيديو وصانع محتوى</h3>
+                <p class="bio">
+                    أقدم خدمة مونتاج فيديوهات ريلز احترافية تناسب إنستجرام وتيك توك، مع التركيز على جذب الانتباه من أول
+                    ثانية. يتم تحسين جودة الفيديو، ضبط الألوان، إضافة مؤثرات بصرية وانتقالات سلسة، مع مزامنة الصوت بشكل
+                    دقيق لزيادة التفاعل والمشاهدة.
+                    <br><br>
+                    أهتم بإخراج الفيديو بشكل إبداعي يعكس فكرتك ويوصل رسالتك بشكل سريع ومؤثر، سواء كان محتوى تعليمي،
+                    ترويجي أو شخصي.
+                </p>
+                <div class="hero-buttons">
+                    <a href="https://youtube.com/@yehia_edit?si=8SGFKfZeKT2pS84m" target="_blank"
+                        class="btn btn-primary">
+                        <i class="fa-brands fa-youtube"></i> قناتي على يوتيوب
+                    </a>
+                    <a href="#contact" class="btn btn-outline">تواصل معي</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/1JEyGhTf3B/" target="_blank" class="social-icon"
+                        title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/alaeswany?igsh=dmY3dWRpaXJjMnoy" target="_blank"
+                        class="social-icon" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://t.me/+rR30YRTnjfVlNGRk" target="_blank" class="social-icon" title="Telegram"><i
+                            class="fa-brands fa-telegram"></i></a>
+                    <a href="https://www.tiktok.com/@alaswany.515?_r=1&_t=ZS-96E9SnZNQJt" target="_blank"
+                        class="social-icon" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Videos Section -->
+    <section id="videos" class="videos">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title"><span>Portfolio</span></h2>
+                <p class="section-subtitle">معرض أعمالي ومشاريعي</p>
+            </div>
+
+            <div class="portfolio-filters reveal">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <!-- YouTube Dropdown -->
+                <div class="filter-dropdown">
+                    <button class="filter-btn" data-filter="youtube">يوتيوب <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem; margin-right: 5px;"></i></button>
+                    <div class="dropdown-content">
+                        <button class="filter-btn sub-btn" data-filter="youtube">الكل (يوتيوب)</button>
+                        <button class="filter-btn sub-btn" data-filter="youtube-religious">ديني</button>
+                    </div>
+                </div>
+                <div class="filter-dropdown">
+                    <button class="filter-btn" data-filter="reels">ريلز <i class="fa-solid fa-chevron-down"
+                            style="font-size: 0.8rem; margin-right: 5px;"></i></button>
+                    <div class="dropdown-content">
+                        <button class="filter-btn sub-btn" data-filter="reels">الكل (ريلز)</button>
+                        <button class="filter-btn sub-btn" data-filter="reels-religious">ديني</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="video-grid" id="portfolio-grid">
+                <!-- Video 1 -->
+                <div class="video-card reveal" data-category="reels">
+                    <video controls class="portfolio-video">
+                        <source src="videos/تحويل صوت لفديو.mp4" type="video/mp4">
+                        متصفحك لا يدعم تشغيل الفيديوهات.
+                    </video>
+                    <div class="video-info">
+                        <h3 class="video-title">تحويل صوت لفيديو</h3>
+                        <p class="video-desc">نموذج احترافي لتحويل المقاطع الصوتية إلى محتوى مرئي جذاب.</p>
+                    </div>
+                </div>
+
+                <!-- Video 2 -->
+                <div class="video-card reveal delay-1" data-category="youtube youtube-religious">
+                    <video controls class="portfolio-video">
+                        <source src="videos/ريلز ديني.mp4" type="video/mp4">
+                        متصفحك لا يدعم تشغيل الفيديوهات.
+                    </video>
+                    <div class="video-info">
+                        <h3 class="video-title">ريلز ديني</h3>
+                        <p class="video-desc">تصميم مونتاج لفيديو قصير (Reel) بمحتوى ديني وتأثيرات بصرية مميزة.</p>
+                    </div>
+                </div>
+
+                <!-- Video 3 -->
+                <div class="video-card reveal delay-2" data-category="reels reels-religious">
+                    <video controls class="portfolio-video">
+                        <source src="videos/ريلز ديني (2).mp4" type="video/mp4">
+                        متصفحك لا يدعم تشغيل الفيديوهات.
+                    </video>
+                    <div class="video-info">
+                        <h3 class="video-title">ريلز ديني (2)</h3>
+                        <p class="video-desc">نموذج آخر لفيديو قصير (Reel) ديني بأسلوب مونتاج مختلف وجذاب.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inquiries Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">تواصل <span>معي</span></h2>
+                <p class="section-subtitle">هل لديك استفسار أو طلب عمل؟ لا تتردد في مراسلتي</p>
+            </div>
+
+            <div class="contact-wrapper reveal">
+                <div class="contact-info">
+                    <h3>معلومات التواصل</h3>
+                    <p>أنا متاح دائماً للرد على استفساراتكم والتعاون في مشاريع جديدة مميزة.</p>
+
+                    <div class="info-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <h4>البريد الإلكتروني</h4>
+                            <p>contact@yehiaedit.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4>الموقع</h4>
+                            <p>متاح للعمل عن بعد</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fa-brands fa-youtube"></i>
+                        <div>
+                            <h4>القناة</h4>
+                            <p>vedio editing</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="fullName">الاسم الكامل</label>
+                            <input type="text" id="fullName" placeholder="أدخل اسمك الكامل" required>
+                            <span class="error-msg">الرجاء إدخال الاسم الكامل</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">البريد الإلكتروني</label>
+                            <input type="email" id="email" placeholder="example@email.com" required>
+                            <span class="error-msg">الرجاء إدخال بريد إلكتروني صحيح</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">رقم الهاتف</label>
+                            <input type="tel" id="phone" placeholder="أدخل رقم هاتفك (اختياري)">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">الرسالة</label>
+                            <textarea id="message" rows="5" placeholder="اكتب رسالتك هنا..." required></textarea>
+                            <span class="error-msg">الرجاء كتابة رسالة</span>
+                        </div>
+
+                        <button type="submit" class="btn btn-submit">
+                            إرسال الرسالة <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    <div id="successMessage" class="success-message">
+                        <i class="fa-solid fa-circle-check"></i>
+                        تم إرسال رسالتك بنجاح! سأتواصل معك قريباً.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>يحيي<span>.</span>إبراهيم</h2>
+                    <p>vedio editing</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://youtube.com/@yehia_edit?si=8SGFKfZeKT2pS84m" target="_blank"><i
+                            class="fa-brands fa-youtube"></i></a>
+                    <a href="https://www.facebook.com/share/1JEyGhTf3B/" target="_blank"><i
+                            class="fa-brands fa-facebook"></i></a>
+                    <a href="https://www.instagram.com/alaeswany?igsh=dmY3dWRpaXJjMnoy" target="_blank"><i
+                            class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@alaswany.515?_r=1&_t=ZS-96E9SnZNQJt" target="_blank"><i
+                            class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://t.me/+rR30YRTnjfVlNGRk" target="_blank"><i class="fa-brands fa-telegram"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 يحيي إبراهيم يحيي. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
